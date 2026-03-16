@@ -5,3 +5,6 @@ print(x + y)
 print(x * y)
 print(x ** y)
 
+r= "caca"
+u= "peo"
+print(r+u)
